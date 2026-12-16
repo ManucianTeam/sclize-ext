@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Khôi">
+<title>Cài đặt Social Inbox</title>
+<style>
+:root{font:16px "Segoe UI",system-ui,sans-serif;color:#172823;background:#f5f7f6}
+body{margin:0}main{max-width:740px;margin:auto;padding:48px 22px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+h1{font-size:2rem;margin:0;line-height:1.15}header p{color:#405853;margin:6px 0 0}
+section{background:#fff;border:1px solid #dce5e1;border-radius:14px;padding:20px 24px;margin:14px 0}
+h2{font-size:1.2rem;margin:0 0 10px}p,li{line-height:1.58}
+ul,ol{padding-left:1.4rem}li+li{margin-top:8px}
+code{background:#e9f3ee;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="Extension/icon48.png" width="48" height="48" alt="">
+<div><h1>Social Inbox</h1><p>Windows 11 · Phiên bản 2.1.0 · Tác giả Khôi</p></div>
+</header>
+<section>
+<h2>Cài ứng dụng và kết nối trình duyệt</h2>
+<ol>
+<li>Giải nén toàn bộ ZIP rồi chạy <strong>CaiDat.cmd</strong>. Sau khi cài xong, Social Inbox mở từ menu Start và chạy dưới khay hệ thống.</li>
+<li>Mở <code>chrome://extensions</code> hoặc <code>edge://extensions</code>. Bật <strong>Developer mode</strong> (Chế độ dành cho nhà phát triển), chọn <strong>Load unpacked</strong> (Tải tiện ích đã giải nén).</li>
+<li>Dán <code>%LOCALAPPDATA%\SocialInbox\App\Extension</code> vào ô đường dẫn của hộp chọn thư mục, nhấn Enter và chọn thư mục <strong>Extension</strong>. Nếu hộp thoại không mở rộng biến môi trường, dán đường dẫn vào File Explorer trước rồi sao chép địa chỉ đã mở.</li>
+<li>Trong menu Tiện ích của trình duyệt, mở <strong>Social Inbox</strong> và bấm <strong>Kiểm tra</strong>. Dùng <strong>Gửi thông báo thử</strong> để tạo một mục mẫu trong hộp thư Windows. Tải lại các tab mạng xã hội đã mở trước khi cài.</li>
+</ol>
+</section>
+<section>
+<h2>Nâng cấp từ phiên bản cũ</h2>
+<ol>
+<li>Chọn <strong>Thoát</strong> ở khay Social Inbox rồi đóng trình duyệt trước khi chạy <strong>CaiDat.cmd</strong> của bản mới.</li>
+<li>Khi mở lại trình duyệt, tải lại tiện ích ở trang quản lý tiện ích hoặc bật lại tiện ích nếu trình duyệt đã tắt. Tải lại các tab mạng xã hội rồi bấm <strong>Kiểm tra</strong>.</li>
+<li>Kho lịch sử mã hóa của bản 2.0 tiếp tục dùng trên bản 2.1. Nếu nâng cấp từ 1.0, hộp thư chuyển các mục hợp lệ còn hạn sang kho mã hóa ở lần mở đầu tiên. Mục cũ bị hỏng có thể vẫn nằm trong thư mục dữ liệu cũ. Hàng đợi tiện ích được xóa khi tải lại tiện ích.</li>
+</ol>
+</section>
+<section>
+<h2>Dùng hằng ngày</h2>
+<ul>
+<li>Mở các trang bạn dùng và giữ tab đăng nhập trong Chrome hoặc Edge. Bạn có thể thu nhỏ trình duyệt và đóng cửa sổ Social Inbox. Biểu tượng ứng dụng vẫn nằm cạnh đồng hồ Windows, đôi khi ở bên dưới mũi tên <strong>^</strong>.</li>
+<li>Tiện ích có công tắc riêng cho Facebook, Messenger, Instagram, TikTok, X, Reddit, Discord, YouTube và Threads. Mặc định lịch sử chỉ ghi nguồn và tín hiệu nhận được. Bật <strong>Lưu tiêu đề và nội dung</strong> nếu muốn lưu chi tiết do tab phát.</li>
+<li>Ứng dụng nhận số chưa đọc nếu trang đưa số đó lên đầu tiêu đề tab. Một số thông báo được gửi hoàn toàn từ service worker của trang nên chỉ đi qua hệ thống thông báo gốc của trình duyệt. Khả năng bắt tín hiệu phụ thuộc từng trang, trạng thái đăng nhập và việc tab có đang hoạt động trong nền hay đã bị trình duyệt đưa vào chế độ ngủ.</li>
+<li>Mở hộp thư để lọc theo nguồn, tìm bằng <strong>Ctrl+F</strong>, đánh dấu đã đọc hoặc xóa một mục. Trạng thái đã đọc chỉ áp dụng trong Social Inbox. Thông báo Windows chỉ hiện nguồn hoặc số mục mới.</li>
+<li>Chọn <strong>Changelog</strong> ở thanh bên để xem các tính năng và thay đổi theo phiên bản. Chọn <strong>Credit</strong> để xem tác giả Khôi. Cả hai mục đều có lối mở từ menu khay hệ thống.</li>
+<li>Bấm chuột phải vào biểu tượng khay để tắt thông báo Windows, đổi tùy chọn chạy khi đăng nhập hoặc thoát ứng dụng.</li>
+</ul>
+</section>
+<section>
+<h2>Lịch sử và quyền riêng tư</h2>
+<p>Lịch sử mới được mã hóa bằng Windows DPAPI theo tài khoản Windows hiện tại. Ứng dụng giữ tối đa 500 mục trong 30 ngày. Tiện ích giữ tối đa 120 mục chờ, trong tối đa 24 giờ của phiên trình duyệt. Hàng đợi mất khi đóng hẳn trình duyệt.</p>
+<p>Cài đặt ở phạm vi người dùng. Cầu nối dùng kênh Native Messaging riêng của trình duyệt. DPAPI bảo vệ dữ liệu lưu trên đĩa theo tài khoản Windows. Các tiến trình khác chạy dưới chính tài khoản đó vẫn nằm trong cùng ranh giới tin cậy.</p>
+<p><a href="Changelog.html">Xem nhật ký thay đổi</a></p>
+</section>
+<section>
+<h2>Gỡ cài đặt</h2>
+<p>Gỡ tiện ích trong Chrome hoặc Edge, chọn <strong>Thoát</strong> từ khay hệ thống rồi chạy <strong>GoCaiDat.cmd</strong> trong thư mục đã giải nén. Lịch sử còn trong <code>%LOCALAPPDATA%\SocialInbox\Data</code> nếu bạn muốn giữ để cài lại.</p>
+</section>
+</main>
+</body>
+</html>

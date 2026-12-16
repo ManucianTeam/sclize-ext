@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="author" content="Khôi" />
+<title>Changelog · Social Inbox</title>
+<style>
+:root{font:16px "Segoe UI",system-ui,sans-serif;color:#172823;background:#f5f7f6}
+body{margin:0;padding:36px 20px}
+main{max-width:760px;margin:auto}
+h1{font-size:2rem;margin:0 0 8px}h2{margin:0 0 4px;font-size:1.45rem;color:#096657}
+h3{margin:20px 0 8px;font-size:1rem}
+p,li{line-height:1.56}header p{margin:0 0 22px;color:#405853}
+article{background:#fff;border:1px solid #dce5e1;border-radius:12px;padding:20px 24px;margin:0 0 14px}
+article>p{margin:0;color:#405853}
+ul{margin-top:8px;padding-left:1.4rem}li+li{margin-top:7px}a{color:#096657}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Changelog</h1><p>Social Inbox · Tác giả Khôi</p></header>
+<article>
+<h2>2.1.0</h2>
+<p>Giao diện mới với Hộp thư, Changelog và Credit</p>
+<section>
+<h3>Điều hướng trong ứng dụng Windows</h3>
+<ul>
+<li>Thanh bên có ba mục Hộp thư, Changelog và Credit. Mục đang mở được tô màu và có số phiên bản ở cuối thanh bên.</li>
+<li>Chuyển qua lại giữa các mục mà vẫn giữ bộ lọc, ô tìm kiếm và thông báo đang chọn trong hộp thư, nếu thông báo đó vẫn còn.</li>
+<li>Ctrl+F từ bất kỳ mục nào đưa bạn về ô tìm trong hộp thư. Menu khay mở thẳng trang Credit hoặc Changelog trong ứng dụng.</li>
+</ul>
+</section>
+<section>
+<h3>Changelog theo phiên bản</h3>
+<ul>
+<li>Chọn 2.1.0, 2.0.0 hoặc 1.0.0 từ danh sách. Phiên bản mới nhất hiện mặc định.</li>
+<li>Chi tiết được nhóm theo tính năng, giao diện, quyền riêng tư và cài đặt tùy phiên bản. Bạn có thể cuộn và sao chép nội dung trực tiếp trong cửa sổ.</li>
+<li>Tệp Changelog.html đi kèm để xem ngoại tuyến. Nội dung đó cũng được dùng để hiển thị trong ứng dụng.</li>
+</ul>
+</section>
+<section>
+<h3>Credit và nâng cấp</h3>
+<ul>
+<li>Trang Credit hiển thị tác giả Khôi và phiên bản đang chạy.</li>
+<li>Khi nâng cấp từ 2.0, bộ cài giữ nguyên kho lịch sử mã hóa và trạng thái đã đọc. Sau khi cài, tải lại tiện ích và các tab đang theo dõi.</li>
+</ul>
+</section>
+</article>
+<article>
+<h2>2.0.0</h2>
+<p>Bảo vệ lịch sử và kiểm soát nội dung thông báo</p>
+<section>
+<h3>Bảo mật và quyền riêng tư</h3>
+<ul>
+<li>Mã hóa thông báo và trạng thái đã đọc bằng Windows DPAPI theo tài khoản đăng nhập. Windows cấp quyền truy cập kho mới cho tài khoản đó và hệ thống.</li>
+<li>Cầu nối Chrome và Edge kiểm tra ID tiện ích, phiên bản giao thức và dữ liệu đầu vào. Gói gửi có giới hạn kích thước, số mục, tốc độ nhận và ký tự điều khiển.</li>
+<li>Mặc định chỉ lưu nguồn và loại thông báo. Bật Lưu tiêu đề và nội dung trong từng hồ sơ trình duyệt nếu muốn lưu chi tiết.</li>
+</ul>
+</section>
+<section>
+<h3>Hộp thư và kết nối</h3>
+<ul>
+<li>Thêm tìm kiếm theo tiêu đề hoặc nội dung bằng Ctrl+F và xóa từng mục khỏi lịch sử.</li>
+<li>Nút Kiểm tra xác nhận cầu nối mà không tạo mục mẫu. Tiện ích hiển thị trạng thái kết nối và số mục chờ gửi.</li>
+<li>Hàng đợi trong phiên trình duyệt giữ tối đa 120 mục. Tiện ích tăng khoảng chờ giữa các lần thử lại khi cầu nối gặp lỗi.</li>
+<li>Gom các thông báo Windows đến liên tiếp. Kho trên máy giữ tối đa 500 mục trong 30 ngày.</li>
+</ul>
+</section>
+<section>
+<h3>Cài đặt và chuyển lịch sử</h3>
+<ul>
+<li>Bộ cài kiểm tra DPAPI và giao thức trước khi thay ứng dụng. Nếu bước đổi thư mục hoặc đăng ký cầu nối thất bại, bộ cài thử khôi phục thư mục của bản đang dùng.</li>
+<li>Khi mở hộp thư lần đầu, ứng dụng chuyển các mục hợp lệ còn hạn và trạng thái đã đọc từ bản 1.0 vào kho mã hóa.</li>
+</ul>
+</section>
+</article>
+<article>
+<h2>1.0.0</h2>
+<p>Bản đầu tiên cho Windows 11</p>
+<section>
+<h3>Hộp thư và ứng dụng chạy nền</h3>
+<ul>
+<li>Nhận tín hiệu từ các tab Facebook, Messenger, Instagram, TikTok, X, Reddit, Discord, YouTube và Threads trên Chrome hoặc Edge.</li>
+<li>Hiển thị nguồn, thời gian, nội dung và trạng thái đã đọc. Hộp thư lọc theo nguồn hoặc chỉ xem mục chưa đọc.</li>
+<li>Đóng cửa sổ để thu về khay Windows. Từ khay, có thể mở lại hộp thư, tắt thông báo Windows hoặc đổi tùy chọn chạy khi đăng nhập.</li>
+</ul>
+</section>
+<section>
+<h3>Tiện ích và bộ cài</h3>
+<ul>
+<li>Tắt hoặc bật từng nguồn trong tiện ích. Nút Gửi thông báo thử tạo một mục mẫu để kiểm tra luồng từ trình duyệt tới Windows.</li>
+<li>Bộ cài theo tài khoản Windows đăng ký cầu nối Chrome và Edge. Tiện ích được nạp từ thư mục Extension trong trình duyệt.</li>
+</ul>
+</section>
+</article>
+<p><a href="HuongDan.html">Hướng dẫn cài đặt và sử dụng</a></p>
+</main>
+</body>
+</html>

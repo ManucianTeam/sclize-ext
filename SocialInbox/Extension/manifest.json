@@ -1,0 +1,98 @@
+{
+  "manifest_version": 3,
+  "name": "Social Inbox",
+  "version": "2.1.0",
+  "minimum_chrome_version": "111",
+  "description": "Gửi thông báo từ các tab mạng xã hội đến Social Inbox trên Windows. Tác giả Khôi.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2x2fN/20BcP4IRA3g7Yjv7vsSeFumHynuZRe1iGlGuwZIivXcrj8vfuWad3I9cm5fxKihlzeqR8K4vQWKCTFzlh+o1zVlw2OdPczmXwv9wtqiC04EiFUTncJikUPzCjNtXBrLZzFF4rKB6M5hnEQUT1TqBeN/mBNlUgsg1c3Po1cyC9udy0Y2S15HB5tQvC5aD/oCY3vAC3t3GkjlSkNTA4pHp4uD4sdQ5AV7FYyR/UTb+ETbcIRJ1niTWIqBRCf25PXXxMaJbpZijvNu/+z6dHBCkLlOnfEem8Hf75rMNtgbrs7PwTtWDNq4/pRXObZ/ZQUrgDEs41oTgCiqjQYLwIDAQAB",
+  "permissions": [
+    "nativeMessaging",
+    "storage",
+    "alarms"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon32.png"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://facebook.com/*",
+        "https://www.facebook.com/*",
+        "https://m.facebook.com/*",
+        "https://web.facebook.com/*",
+        "https://messenger.com/*",
+        "https://www.messenger.com/*",
+        "https://instagram.com/*",
+        "https://www.instagram.com/*",
+        "https://tiktok.com/*",
+        "https://www.tiktok.com/*",
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://twitter.com/*",
+        "https://www.twitter.com/*",
+        "https://reddit.com/*",
+        "https://www.reddit.com/*",
+        "https://old.reddit.com/*",
+        "https://discord.com/*",
+        "https://www.discord.com/*",
+        "https://youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://threads.com/*",
+        "https://www.threads.com/*",
+        "https://threads.net/*",
+        "https://www.threads.net/*"
+      ],
+      "js": [
+        "sites.js",
+        "tab.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://facebook.com/*",
+        "https://www.facebook.com/*",
+        "https://m.facebook.com/*",
+        "https://web.facebook.com/*",
+        "https://messenger.com/*",
+        "https://www.messenger.com/*",
+        "https://instagram.com/*",
+        "https://www.instagram.com/*",
+        "https://tiktok.com/*",
+        "https://www.tiktok.com/*",
+        "https://x.com/*",
+        "https://www.x.com/*",
+        "https://twitter.com/*",
+        "https://www.twitter.com/*",
+        "https://reddit.com/*",
+        "https://www.reddit.com/*",
+        "https://old.reddit.com/*",
+        "https://discord.com/*",
+        "https://www.discord.com/*",
+        "https://youtube.com/*",
+        "https://www.youtube.com/*",
+        "https://m.youtube.com/*",
+        "https://threads.com/*",
+        "https://www.threads.com/*",
+        "https://threads.net/*",
+        "https://www.threads.net/*"
+      ],
+      "js": [
+        "page.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_start"
+    }
+  ]
+}

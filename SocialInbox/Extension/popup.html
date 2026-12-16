@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Inbox</title>
+  <link href="popup.css" rel="stylesheet">
+  <script src="sites.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icon32.png" width="32" height="32" alt="">
+    <div><h1>Social Inbox</h1><p>Thông báo từ các tab đang mở</p></div>
+  </header>
+  <p id="connection" class="connection" aria-live="polite">Đang đọc trạng thái…</p>
+  <div id="sites" role="group" aria-label="Nguồn thông báo"></div>
+  <label class="privacy"><input id="privacy" type="checkbox" disabled> Lưu tiêu đề và nội dung</label>
+  <div class="actions">
+    <button id="check" class="secondary" type="button">Kiểm tra</button>
+    <button id="demo" type="button">Gửi thông báo thử</button>
+  </div>
+  <p id="status" role="status"></p>
+  <footer>Tác giả Khôi · Phiên bản 2.1.0</footer>
+</body>
+</html>
